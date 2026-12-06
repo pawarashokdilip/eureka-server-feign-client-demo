@@ -1,0 +1,6 @@
+server:
+  port: 1111
+
+spring:
+  application:
+    name: 02_Admin_Server
